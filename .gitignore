@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+
+!.env.example
+
+# Database
+*.db
+
+# Frontend
+node_modules/
+dist/
+
+# Editor and OS
+.vscode/
+.DS_Store
